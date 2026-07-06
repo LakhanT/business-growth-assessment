@@ -70,7 +70,7 @@
   font-family: var(--font-display);
   font-size: clamp(1.1rem, 1.6vw, 1.35rem);
   font-weight: 600;
-  color: #fff;
+  color: #2e282c;
   background: var(--accent-primary);
   border-radius: var(--radius-md);
   transition: transform 0.15s, background 0.15s;

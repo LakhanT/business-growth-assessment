@@ -30,7 +30,7 @@ function ScoreRing({ score, grade }) {
   return (
     <div className="score-ring-container">
       <svg viewBox="0 0 200 200" className="score-ring-svg">
-        <circle cx="100" cy="100" r="90" fill="none" stroke="#f5d5e0" strokeWidth="12" />
+        <circle cx="100" cy="100" r="90" fill="none" stroke="#554a51" strokeWidth="12" />
         <motion.circle
           cx="100"
           cy="100"
@@ -242,7 +242,7 @@ export default function Dashboard({ formData, results, onRestart }) {
           align-items: center;
           justify-content: center;
           background: var(--accent-primary);
-          color: #fff;
+          color: #2e282c;
           border-radius: 8px;
           font-weight: 700;
           font-size: 0.9rem;
